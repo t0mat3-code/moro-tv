@@ -1,0 +1,53 @@
+{
+  "name": "Moro TV",
+  "author": "Actualizada 01/03/26",    
+  "url": "https://raw.githubusercontent.com/Jayoir/1/main/index",
+  
+
+   "info": "This",
+  "image": "https://c.tenor.com/q80_DoRce1MAAAAd/tv-no-signal.gif",
+  
+  "groups": 
+  [
+    {
+      "name": "📽️🎬 Pelis",
+      "image": "https://i.kinja-img.com/gawker-media/image/upload/s--ZQ36YslT--/c_fill,fl_progressive,g_north,h_358,q_80,w_636/wdka33ttfclnwzzfnwg9.gif",
+      "groups":
+      [
+        {
+          "name": "Chucky Cine MP4 MoroTV 1",
+          "image": "https://www.eltiempo.com/files/image_640_428/uploads/2021/10/29/617c82b007708.jpeg",
+          "url": "https://raw.githubusercontent.com/Chukymlapla/Cinexin/refs/heads/main/Cinexin",
+	  "import":true
+        },
+       
+		{
+          "name": "Chucky Cine MP4 MoroTV 2",
+          "image": "https://www.eltiempo.com/files/image_640_428/uploads/2021/10/29/617c82b007708.jpeg",
+          "url": "https://ghostbin.axel.org/paste/o3mbx/raw",
+	  "import":true
+        }
+      ]
+    },
+    {
+      "name": "📽️🎬 Series",
+      "image": "https://seeklogo.com/images/Y/youtube-tv-shows-logo-16EB8B9C93-seeklogo.com.png",
+      "groups":
+      [
+        {
+          "name": "Series MoroTV 1",
+          "image": "https://seeklogo.com/images/Y/youtube-tv-shows-logo-16EB8B9C93-seeklogo.com.png",
+          "url": "https://raw.githubusercontent.com/yIsus-mEx/AF1CIONADOS2/main/07.Menu.SeRies.w3u",
+        "import": false
+        },
+
+        {
+          "name": "Series MoroTV 2",
+          "image": "https://seeklogo.com/images/Y/youtube-tv-shows-logo-16EB8B9C93-seeklogo.com.png",
+          "url": "https://series-af1cionados.vercel.app/Menu%20SeRies.w3u",
+	  "import":true
+        }
+      ]
+    }      
+  ]
+}
